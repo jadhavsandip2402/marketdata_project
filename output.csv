@@ -1,0 +1,478 @@
+ISIN;Name;Date;MACD_buy;MACD_sell;stoch_buy;stoch_sell;sma_buy;sma_sell;ema_buy;ema_sell
+INE883F01010;Aadhar Housing Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE767A01016;Aarti Drugs Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE674K01013;Aditya Birla Capital Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE647O01011;Aditya Birla Fashion and Retail Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE814H01011;Adani Power Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE024001021;Aeroflex Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE418H01029;Allcargo Logistics Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE270A01029;Alok Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE079A01024;Ambuja Cements Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE242C01024;Anant Raj Limited;2025-07-25;False;False;True;False;False;True;True;False
+INE713T01028;Apollo Micro Systems Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE885A01032;Amara Raja Energy & Mobility Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE348A01023;Ashapura Minechem Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE208A01029;Ashok Leyland Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE949L01017;AU Small Finance Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE898S01029;Aurum PropTech Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE699H01024;Adani Wilmar Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE238A01034;Axis Bank Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE02EZ01022;Axita Cotton Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE933K01021;Bajaj Consumer Care Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE306A01021;Bajaj Hindusthan Sugar Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE545U01014;Bandhan Bank Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE028A01039;Bank of Baroda;2025-07-25;False;False;True;False;True;False;True;False
+INE084A01016;Bank of India;2025-07-25;False;False;False;True;True;False;True;False
+INE412G01024;Bcl Industries Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE171Z01026;Bharat Dynamics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE263A01024;Bharat Electronics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE397D01024;Bharti Airtel Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE257A01026;Bharat Heavy Electricals Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE376G01013;Biocon Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE350H01032;B. L. Kashyap and Sons Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE666D01022;BOROSIL RENEWABLES LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE029A01011;Bharat Petroleum Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE727S01012;Bharat Road Network Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE118H01025;BSE Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE476A01022;Canara Bank;2025-07-25;False;False;True;False;True;False;True;False
+INE736A01011;Central Depository Services (India) Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE483A01010;Central Bank of India;2025-07-25;False;False;True;False;False;True;False;True
+INE486A01021;CESC Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE180C01042;Capri Global Capital Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE067A01029;CG Power and Industrial Solutions Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE178A01016;Chennai Petroleum Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE102B01014;Choice International Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE121A01024;Cholamandalam Investment and Finance Company Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE059A01026;Cipla Limited;2025-07-25;False;False;True;False;False;True;True;False
+INE522F01014;Coal India Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE704P01025;Cochin Shipyard Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE335K01011;Coffee Day Enterprises Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE299U01018;Crompton Greaves Consumer Electricals Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE509F01029;Cupid Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE016A01026;Dabur India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE879I01012;Valor Estate Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE503A01015;DCB Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE148O01028;Delhivery Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE947J01015;Den Networks Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE872J01023;Devyani International Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE680A01011;Dhanlaxmi Bank Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE274G01010;Dhani Services Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE836F01026;Dish TV India Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE271C01023;DLF Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE07O001026;Easy Trip Planners Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE532F01054;Edelweiss Financial Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE086A01029;Electrosteel Castings Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE510A01028;Engineers India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE0G5901015;EPACK Durable Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE063P01018;Equitas Small Finance Bank Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE418N01035;Integra Essentia Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE688J01023;Excel Realty N Infra Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE302A01020;Exide Industries Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE512B01022;FCS Software Solutions Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE171A01029;The Federal Bank  Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE007N01010;Fedbank Financial Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE183A01024;Finolex Industries Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE061F01013;Fortis Healthcare Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE129A01019;GAIL (India) Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE297H01019;Gallantt Ispat Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE691Z01023;Ganga Forging Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE224E01028;GACM Technologies Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE224E01036;GACM Technologies Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE935A01035;Glenmark Pharmaceuticals Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE131A01031;Gujarat Mineral Development Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE776C01039;GMR Airports Infrastructure Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE0CU601026;GMR Power and Urban Infra Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE925Y01036;Godha Cabcon & Insulation Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE517F01014;Gujarat Pipavav Port Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE390G01014;GPT Infraprojects Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE999K01014;Orient Green Power Company Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE192H01020;GRM Overseas Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE026A01025;Gujarat State Fertilizers & Chemicals Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE221H01019;GTL Infrastructure Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE066F01020;Hindustan Aeronautics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE00EV01017;Hariom Pipe Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE982F01036;Hathway Cable & Datacom Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE473B01035;Hatsun Agro Product Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE549A01026;Hindustan Construction Company Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE860A01027;HCL Technologies Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE040A01034;HDFC Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE795G01014;HDFC Life Insurance Company Limited;2025-07-25;True;False;True;False;True;False;True;False
+INE548A01028;HFCL Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE038A01020;Hindalco Industries Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE531E01026;Hindustan Copper Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE094A01015;Hindustan Petroleum Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE030A01027;Hindustan Unilever Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE267A01025;Hindustan Zinc Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE703H01016;Hubtown Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE031A01017;Housing & Urban Development Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE069I01010;Indiabulls Real Estate Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE148I01020;Indiabulls Housing Finance Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE090A01021;ICICI Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE726G01019;ICICI Prudential Life Insurance Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE008A01015;IDBI Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE669E01016;Vodafone Idea Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE092T01019;IDFC First Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE022Q01020;Indian Energy Exchange Limited;2025-07-25;False;False;True;False;True;False;False;True
+INE039A01010;IFCI Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE203G01027;Indraprastha Gas Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE053A01029;The Indian Hotels Company Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE095A01012;IndusInd Bank Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE121J01017;Indus Towers Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE483S01020;Infibeam Avenues Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE009A01021;Infosys Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE510W01014;Inox Green Energy Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE066P01011;Inox Wind Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE878H01024;Inventure Growth & Securities Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE565A01014;Indian Overseas Bank;2025-07-25;False;False;False;True;False;True;False;True
+INE242A01010;Indian Oil Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE0D6701023;India Pesticides Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE821I01022;IRB Infrastructure Developers Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE962Y01021;Ircon International Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE202E01016;Indian Renewable Energy Development Agency Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE053F01010;Indian Railway Finance Corporation Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE154A01025;ITC Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE0HV901016;Le Travenues Technology Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE168A01041;The Jammu & Kashmir Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE854B01010;Jayaswal Neco Industries Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE0MB501011;J.G.Chemicals Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE749A01030;Jindal Steel & Power Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE247D01039;Jindal Worldwide Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE758E01017;Jio Financial Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE175A01038;Jain Irrigation Systems Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE780C01023;JM Financial Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE351F01018;Jaiprakash Power Ventures Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE220G01021;Jindal Stainless Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE121E01018;JSW Energy Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE880J01026;JSW Infrastructure Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE019A01038;JSW Steel Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE209L01016;Jupiter Wagons Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE980O01024;Jyoti CNC Automation Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE197A01024;Jyoti Structures Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE303R01014;Kalyan Jewellers India Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE036D01028;Karur Vysya Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE278R01034;KBC Global Limited;2025-07-25;False;False;False;False;False;True;False;True
+INE164B01022;Kellton Tech Solutions Limited;2025-07-21;False;False;True;False;True;False;True;False
+INE087A01019;Kesoram Industries Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE880L01014;KIOCL Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE237A01028;Kotak Mahindra Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE0I7C01011;Latent View Analytics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE947Q01028;Laurus Labs Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE970X01018;Lemon Tree Hotels Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE115A01026;LIC Housing Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE093R01011;LLOYDS ENGINEERING WORKS LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE018A01030;Larsen & Toubro Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE498L01015;L&T Finance Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE101A01026;Mahindra & Mahindra Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE774D01024;Mahindra & Mahindra Financial Services Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE457A01014;Bank of Maharashtra;2025-07-25;False;False;True;False;True;False;True;False
+INE201A01024;Manali Petrochemicals Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE522D01027;Manappuram Finance Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE558B01017;Mangalore Chemicals & Fertilizers Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE949H01023;Man Infraconstruction Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE196A01026;Marico Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE759A01021;Mastek Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE027H01010;Max Healthcare Institute Limited;2025-07-25;True;False;True;False;True;False;True;False
+INE0CG601016;Max India Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE942G01012;Mcleod Russel India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE831A01028;MIRC Electronics Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE123F01029;MMTC Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE514Y01020;Moksh Ornaments Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE083A01026;Morepen Laboratories Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE775A01035;Samvardhana Motherson International Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE338I01027;Motilal Oswal Financial Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE103A01014;Mangalore Refinery and Petrochemicals Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE0FS801015;Motherson Sumi Wiring India Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE153A01019;Mahanagar Telephone Nigam Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE454M01024;Nagarjuna Fertilizers and Chemicals Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE298J01013;Nippon Life India Asset Management Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE117Z01011;Narmada Agrobase Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE139A01034;National Aluminium Company Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE278M01019;Navkar Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE095N01031;NBCC (India) Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE868B01028;NCC Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE023H01027;Nectar Lifesciences Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE870H01013;Network18 Media & Investments Limited;2025-07-25;False;True;False;True;True;False;False;True
+INE619B01017;Newgen Software Technologies Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE870D01012;National Fertilizers Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE848E01016;NHPC Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE589A01014;NLC India Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE584A01023;NMDC Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE0NNS01018;NMDC Steel Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE733E01010;NTPC Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE118D01016;Nuvoco Vistas Corporation Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE388Y01029;FSN E-Commerce Ventures Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE426Z01016;Orissa Bengal Carrier Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE274J01014;Oil India Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE213A01029;Oil & Natural Gas Corporation Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE998H01012;Oriental Trimex Limited;2025-07-25;False;False;True;False;True;False;False;True
+INE420C01059;Paisalo Digital Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE074B01023;Paramount Communications Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE088F01024;Paradeep Phosphates Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE883N01014;Parag Milk Foods Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE988S01028;Apeejay Surrendra Park Hotels Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE561H01026;Parsvnath Developers Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE619A01035;Patanjali Foods Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE244B01030;Patel Engineering Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE982J01020;One 97 Communications Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE602A01031;PCBL LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE347G01014;Petronet LNG Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE134E01011;Power Finance Corporation Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE367G01038;Prime Focus Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE160A01022;Punjab National Bank;2025-07-25;False;False;False;True;True;False;True;False
+INE572E01012;PNB Housing Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE417T01026;PB Fintech Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE511C01022;Poonawalla Fincorp Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE752E01010;Power Grid Corporation of India Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE0DK501011;Piramal Pharma Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE603A01013;Prakash Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE608A01012;Punjab & Sind Bank;2025-07-25;False;False;False;True;False;True;False;True
+INE583V01021;Radhika Jeweltech Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE0DD101019;Railtel Corporation Of India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE855B01025;Rain Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE613A01020;Rallis India Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE230R01035;Rama Steel Tubes Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE05CZ01011;Ratnaveer Precision Engineering Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE301A01014;Raymond Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE976G01028;RBL Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE027A01015;Rashtriya Chemicals and Fertilizers Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE020B01018;REC Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE891D01026;Redington Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE002A01018;Reliance Industries Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE621H01010;Religare Enterprises Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE087H01022;Shree Renuka Sugars Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE217K01011;Reliance Home Finance Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE614G01033;Reliance Power Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE834M01019;RattanIndia Enterprises Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE399K01017;RattanIndia Power Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE415G01027;Rail Vikas Nigam Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE888C01040;Sadhana Nitrochem Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE114A01011;Steel Authority of India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE190H01024;Sakuma Exports Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE170V01027;Salasar Techno Engineering Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE08U801020;Samhi Hotels Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE324X01026;Sarveshwar Foods Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE626A01014;Saurashtra Cement Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE04AK01028;SBC Exports Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE423Y01016;SBFC Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE062A01020;State Bank of India;2025-07-25;False;False;False;True;True;False;True;False
+INE480C01038;Som Distilleries & Breweries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE964H01014;SEPC Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE500L01026;S H Kelkar and Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE632X01030;Shrenik Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE810G01011;Shyam Metalics and Energy Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE0D0K01022;Sigachi Industries Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE325D01025;Sindhu Trade Links Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE002L01015;SJVN Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE01IU01018;Sky Gold Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE073K01018;Sona BLW Precision Forgings Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE683A01023;The South Indian Bank Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE937A01023;SPML Infra Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE503B01021;STEEL EXCHANGE INDIA LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE089C01029;Sterlite Technologies Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE044A01036;Sun Pharmaceutical Industries Limited;2025-07-25;True;False;True;False;False;True;False;True
+INE040H01021;Suzlon Energy Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE665A01038;Swan Energy Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE00M201021;Sterling and Wilson Renewable Energy Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE312C01025;Syncom Formulations (India) Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE0DYJ01015;Syrma SGS Technology Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE483C01032;Tanla Platforms Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE155A01022;Tata Motors Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE245A01021;Tata Power Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE081A01020;Tata Steel Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE467B01029;Tata Consultancy Services Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE621L01012;Texmaco Rail & Engineering Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE305A01015;Tourism Finance Corporation of India Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE332A01027;Thomas Cook  (India)  Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE133E01013;Tilaknagar Industries Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE508G01029;Time Technoplast Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE615H01020;TITAGARH RAIL SYSTEMS LIMITED;2025-07-25;False;False;False;True;False;True;False;True
+INE064C01022;Trident Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE691A01018;UCO Bank;2025-07-25;False;False;False;True;False;True;False;True
+INE225C01029;Udaipur Cement Works Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE551W01018;Ujjivan Small Finance Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE692A01016;Union Bank of India;2025-07-25;False;False;False;True;True;False;True;False
+INE694A01020;Unitech Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE628A01036;UPL Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE550C01020;Urja Global Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE735W01017;Utkarsh Small Finance Bank Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE051B01021;Vakrangee Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE893I01013;Vascon Engineers Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE205A01025;Vedanta Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE159N01027;Viji Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE806A01020;Vikas EcoTech Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE161L01027;Vikas Lifecare Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE579C01029;Vimta Labs Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE192B01031;Welspun Living Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE075A01022;Wipro Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE0JO301016;Yatharth Hospital & Trauma Care Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE528G01035;Yes Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE256A01028;Zee Entertainment Enterprises Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE966H01019;Zee Media Corporation Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE520A01027;Zensar Technologies Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE758T01015;Zomato Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE144J01027;20 Microns Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE466L01038;360 ONE WAM LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE769A01020;Aarti Industries Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE012A01025;ACC Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE931S01010;Adani Energy Solutions Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE364U01010;Adani Green Energy Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE415A01038;AGI Greenpac Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE740V01019;Agro Phos India Limited;2025-07-25;False;False;True;False;False;True;True;False
+INE206F01022;Authum Investment & Infrastructure Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE298G01027;Ajmera Realty & Infra India Limited;2025-07-25;True;False;True;False;True;False;True;False
+INE256Z01025;Akshar Spintex Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE732I01013;Angel One Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE702C01027;APL Apollo Tubes Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE852O01025;Aptus Value Housing Finance India Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE420B01036;Arihant Capital Markets Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE955V01021;Arvind Fashions Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE914M01019;Aster DM Healthcare Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE406A01037;Aurobindo Pharma Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE488D01021;AVT Natural Products Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE918I01026;Bajaj Finserv Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE458B01036;Bhagyanagar India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE465A01025;Bharat Forge Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE00E101023;Bikaji Foods International Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE340A01012;Birla Corporation Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE153T01027;BLS International Services Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE0KBH01020;Blue Jet Healthcare Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE032A01023;Bombay Dyeing & Mfg Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE791I01019;Brigade Enterprises Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE836A01035;BIRLASOFT LIMITED;2025-07-25;False;False;True;False;False;True;False;True
+INE172A01027;Castrol India Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE085A01013;Chambal Fertilizers & Chemicals Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE259A01022;Colgate Palmolive (India) Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE169A01031;Coromandel International Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE741K01010;CREDITACCESS GRAMEEN LIMITED;2025-07-25;False;True;False;True;True;False;True;False
+INE491A01021;City Union Bank Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE136B01020;Cyient Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE055S01018;Cyient DLM Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE00R701025;Dalmia Bharat Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE365B01017;Datamatics Global Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE179G01029;Davangere Sugar Company Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE500A01029;DCW Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE124G01033;Delta Corp Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE600Y01019;Dynamic Cables Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE184H01027;Everest Kanto Cylinder Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE285A01027;Elgi Equipments Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE128A01029;Eveready Industries India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE188A01015;Fertilizers and Chemicals Travancore Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE816B01035;Filatex India Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE128S01021;Five-Star Business Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE451A01017;FORCE MOTORS LTD;2025-07-25;False;False;False;True;True;False;True;False
+INE524A01029;Gabriel India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE079J01017;Gateway Distriparks Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE581X01021;Globe Textiles (India) Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE615I01010;Globus Spirits Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE850D01014;Godrej Agrovet Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE024L01027;Gravita India Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE224A01026;Greaves Cotton Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE08ZM01014;Greenpanel Industries Limited;2025-07-25;False;False;True;False;False;True;True;False
+INE246F01010;Gujarat State Petronet Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE251H01024;GVK Power & Infrastructure Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE176B01034;Havells India Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE253A01025;Hindustan Motors Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE106T01025;Hi-Tech Pipes Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE481N01025;Home First Finance Company India Limited;2025-07-25;True;False;True;False;True;False;True;False
+INE019C01026;Himadri Speciality Chemical Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE349Y01013;Ideaforge Technology Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE530B01024;IIFL Finance Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE172N01012;Imagicaaworld Entertainment Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE383A01012;The India Cements Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE562A01011;Indian Bank;2025-07-25;False;False;True;False;True;False;True;False
+INE803D01021;Indo Borax & Chemicals Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE873D01024;Indoco Remedies Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE344S01016;InfoBeans Technologies Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE306R01017;Intellect Design Arena Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE570A01022;ION Exchange (India) Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE571A01038;IPCA Laboratories Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE455F01025;Jaiprakash Associates Limited;2025-07-21;False;False;False;True;False;True;False;True
+INE953L01027;Jana Small Finance Bank Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE217B01036;Kajaria Ceramics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE438K01021;Sai Silks (Kalamandir) Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE805C01028;KCP Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE138Y01010;Kfin Technologies Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE811A01020;Kirloskar Pneumatic Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE634I01029;KNR Constructions Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE0J1Y01017;Life Insurance Corporation Of India;2025-07-25;False;False;False;True;True;False;True;False
+INE670K01029;Macrotech Developers Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE846D01012;Lords Chloro Alkali Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE818H01020;LT Foods Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE326A01037;Lupin Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE576O01020;Laxmi Organic Industries Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE813A01018;Mahindra Lifespace Developers Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE859Q01017;Manaksia Aluminium Company Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE830Q01018;Manaksia Coated Metals & Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE015D01022;Manaksia Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE750C01026;Marksans Pharma Limited;2025-07-25;False;False;True;False;False;True;True;False
+INE912H01013;MBL Infrastructure Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE317I01021;Metro Brands Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE002S01010;Mahanagar Gas Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE998I01010;Mahindra Holidays & Resorts India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE771A01026;Mirza International Limited;2025-07-25;True;False;True;False;False;True;False;True
+INE997Y01027;Mittal Life Style Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE490G01020;MOIL Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE0CT101020;Meghmani Organics Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE903D01011;Monarch Networth Capital Limited;2025-07-25;False;False;False;True;True;False;False;True
+INE356A01018;MphasiS Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE752G01015;MSP Steel & Power Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE304A01026;Mukand Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE046W01019;Muthoot Microfin Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE987B01026;Natco Pharma Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE189I01024;Nelcast Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE239A01024;Nestle India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE093I01010;Oberoi Realty Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE260D01016;Olectra Greentech Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE090B01011;Omax Autos Limited;2025-07-25;True;False;False;True;True;False;True;False
+INE876N01018;Orient Cement Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE932A01024;Pennar Industries Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE262H01021;Persistent Systems Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE560K01014;PTC India Financial Services Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE211B01039;The Phoenix Mills Limited;2025-07-25;True;False;True;False;False;True;False;True
+INE859A01011;PNB Gilts Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE811K01011;Prestige Estates Projects Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE032B01021;Prime Securities Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE195N01013;Prozone Realty Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE877F01012;PTC India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE961O01016;Rainbow Childrens Medicare Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE331A01037;The Ramco Cements Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE07T201019;Restaurant Brands Asia Limited;2025-07-25;False;True;False;True;True;False;True;False
+INE0LXT01019;Redtape Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE036A01016;Reliance Infrastructure Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE743M01012;RHI MAGNESITA INDIA LIMITED;2025-07-25;False;False;False;True;True;False;False;True
+INE229C01021;Sagar Cements Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE018E01016;SBI Cards and Payment Services Limited;2025-07-25;True;False;False;True;True;False;True;False
+INE123W01016;SBI Life Insurance Company Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE109A01011;Shipping Corporation Of India Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE597J01018;Shalby Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE221J01015;Sharda Cropchem Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE597I01028;Sharda Motor Industries Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE232A01011;Shree Digvijay Cement Co.Ltd;2025-07-25;False;False;False;True;True;False;True;False
+INE217L01019;Shriram Properties Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE985A01022;Sinclairs Hotels Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE294B01019;SML Isuzu Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE624Z01016;Solara Active Pharma Sciences Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE147A01011;Southern Petrochemicals Industries Corporation  Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE647A01010;SRF Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE460H01021;Star Cement Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE398R01022;Syngene International Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE092A01019;Tata Chemicals Limited;2025-07-25;False;False;False;True;False;True;True;False
+INE192A01025;TATA CONSUMER PRODUCTS LIMITED;2025-07-25;False;False;False;True;True;False;True;False
+INE142M01025;Tata Technologies Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE0GK401011;Tatva Chintan Pharma Chem Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE669C01036;Tech Mahindra Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE010J01012;Tejas Networks Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE594H01019;Thyrocare Technologies Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE280A01028;Titan Company Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE849A01020;Trent Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE152M01016;Triveni Turbine Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE256C01024;Triveni Engineering & Industries Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE517B01013;Tata Teleservices (Maharashtra) Limited;2025-07-25;False;True;False;True;False;True;False;True
+INE098201036;Vaxtex Cotfab Limited;2025-07-25;False;False;True;False;True;False;True;False
+INE0IQ001011;Veranda Learning Solutions Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE043W01024;Vijaya Diagnostic Centre Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE665J01013;V-Mart Retail Limited;2025-07-25;False;False;True;False;False;True;False;True
+INE226A01021;Voltas Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE710A01016;VST Industries Limited;2025-07-25;False;False;False;True;False;True;False;True
+INE956G01038;VA Tech Wabag Limited;2025-07-25;False;False;False;True;True;False;True;False
+INE010B01027;Zydus Lifesciences Limited;2025-07-25;False;False;True;False;True;False;True;False

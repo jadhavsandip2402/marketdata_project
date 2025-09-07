@@ -1,0 +1,18 @@
+Retrieving record 500 for symbol (3994, 'Engineers India Limited', 'INE510A01028', datetime.date(1997, 1, 1))
+=======No of records in request:  5284 ======
+Downloaded  1466839  from Upstox
+
+
+Retrieving record 1000 for symbol (4494, 'Latteys Industries Limited', 'INE262Z01023', datetime.date(1997, 1, 1))
+=======No of records in request:  590 ======
+Downloaded  1540292  from Upstox
+
+
+Retrieving record 1500 for symbol (4994, 'Steel Authority of India Limited', 'INE114A01011', datetime.date(1997, 1, 1))
+=======No of records in request:  5302 ======
+Downloaded  1437442  from Upstox
+
+Retrieving record 1978 for symbol (5472, 'Zydus Wellness Limited', 'INE768C01010', datetime.date(1997, 1, 1))
+=======No of records in request:  3621 ======
+Downloaded  1432030  from Upstox
+

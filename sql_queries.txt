@@ -1,0 +1,1 @@
+SELECT idsymbols,symbol,company_name FROM stock_data.symbols,stock_data.symbol_data where symbols.idsymbols = symbol_data.idsymbol and symbol_data.volume > 500000 and data_time between '2024-07-07' and '2024-07-13' group by idsymbols

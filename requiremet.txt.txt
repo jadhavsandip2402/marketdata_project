@@ -1,0 +1,6 @@
+python
+mysql
+breez-api
+requests package
+pandas
+pytz
